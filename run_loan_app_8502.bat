@@ -1,0 +1,3 @@
+@echo off
+echo Starting Loan Default Prediction App on port 8502...
+streamlit run app.py --server.port 8502

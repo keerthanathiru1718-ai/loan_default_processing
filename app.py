@@ -37,7 +37,6 @@ def make_prediction(model, input_array):
 
 
 st.set_page_config(page_title="Loan Default Prediction", layout="wide")
-st.title("🏦 Loan Default Prediction App")
 
 model, scaler, features = load_artifacts()
 df = load_data()
